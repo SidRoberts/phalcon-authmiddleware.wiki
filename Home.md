@@ -87,3 +87,5 @@ class IndexController extends Controller
     }
 }
 ```
+
+All middleware classes must return `true` in order for the action to be processed.
