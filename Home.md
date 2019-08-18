@@ -6,6 +6,8 @@ Install using Composer:
 composer require sidroberts/phalcon-authmiddleware
 ```
 
+For more information on the available releases, check out the [Changelog](https://github.com/SidRoberts/phalcon-authmiddleware/releases).
+
 You'll need to add the event to the `dispatcher` DI service:
 
 ```php
